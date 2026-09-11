@@ -1,10 +1,18 @@
 ## João Victor Rocha
 
-Estudante de Engenharia da Computação na **Univap** (São José dos Campos, SP) e Estagiário de Tecnologia e Projetos na **DSLConsult**.
+Estudante de Engenharia da Computação na **Univap** (São José dos Campos, SP) e Estagiário de Tecnologia na **MaiorH**.
 
-Trabalho com automação de processos, extração de dados e visão computacional — tirando trabalho manual repetitivo do caminho das pessoas.
+Trabalho com automação de processos, pipelines de dados e visão computacional — tirando trabalho manual repetitivo do caminho das pessoas.
 
-### Projetos
+### O que eu construo hoje
+
+- **Pipelines em Python que rodam sozinhos.** Rotinas agendadas no servidor da empresa, com execução diária, que extraem dados do ERP e mantêm os relatórios atualizados sem ninguém apertar nada.
+- **Dashboards gerenciais.** Um arquivo HTML único, com filtros dinâmicos, mapa do Brasil clicável e cards de indicadores para a diretoria — gerado direto da extração do ERP.
+- **Sites institucionais.** Dois sites no ar, do layout à publicação.
+- **Micro-SaaS** integrado ao marketplace do Mercado Livre, em TypeScript.
+- **Tour virtual 360°** de imóveis a partir de fotos de celular: costura de panorama, mapa de profundidade e visualizador com deslocamento.
+
+### Projetos públicos
 
 | Projeto | O que faz | Stack |
 |---|---|---|
@@ -12,11 +20,13 @@ Trabalho com automação de processos, extração de dados e visão computaciona
 | [**robo-scanner-dou**](https://github.com/Jvsrp77/robo-scanner-dou) | Monitora publicações do Diário Oficial da União: lê PDFs em memória, processa até 400 páginas em paralelo e gera relatórios estruturados. | Python, PyMuPDF, Pandas, ThreadPoolExecutor |
 | [**controle_estoque_maui**](https://github.com/Jvsrp77/controle_estoque_maui) | Aplicação multiplataforma de controle de estoque. | C#, .NET MAUI |
 
+Parte do trabalho citado acima é de código proprietário e não está publicada aqui.
+
 ### Tecnologias
 
-**Linguagens:** Python · Java · JavaScript · C# · C · SQL · VBA
-**Bibliotecas e frameworks:** PyMuPDF · Pandas · openpyxl · MediaPipe · .NET MAUI · Spring Boot
-**Dados e ferramentas:** MySQL · Git · Excel avançado (macros) · ProjectLibre
+**Linguagens:** Python · Java · JavaScript · TypeScript · C# · C · SQL · VBA
+**Bibliotecas e frameworks:** Pandas · PyMuPDF · openpyxl · MediaPipe · .NET MAUI · Spring Boot
+**Dados e infraestrutura:** MySQL · ETL · rotinas agendadas em servidor · Git · Excel avançado (macros)
 
 ### Formação e pesquisa
 
@@ -34,17 +44,27 @@ Trabalho com automação de processos, extração de dados e visão computaciona
 
 <br>
 
-Computer Engineering undergraduate at **Univap** (São José dos Campos, Brazil) and Technology & Projects Intern at **DSLConsult**.
+Computer Engineering undergraduate at **Univap** (São José dos Campos, Brazil) and Technology Intern at **MaiorH**.
 
-I build process automation, data extraction pipelines and computer vision tools — taking repetitive manual work off people's hands.
+I build process automation, data pipelines and computer vision tools — taking repetitive manual work off people's hands.
 
-**Projects**
+**What I build**
+
+- Scheduled Python pipelines running unattended on a company server, pulling data from the ERP and keeping reports current with no manual step.
+- Management dashboards delivered as a single self-contained HTML file, with dynamic filters, a clickable map of Brazil and executive KPI cards.
+- Two institutional websites, from layout to launch.
+- A micro-SaaS product integrated with the Mercado Livre marketplace (TypeScript).
+- A 360° virtual property tour built from ordinary phone photos: panorama stitching, depth mapping and a viewer with parallax movement.
+
+**Public projects**
 
 - [**formacerta-pwa**](https://github.com/Jvsrp77/formacerta-pwa) — progressive web app that analyzes exercise form in real time through computer vision, using MediaPipe Pose for in-browser body-landmark detection. Undergraduate capstone project. *JavaScript*
 - [**robo-scanner-dou**](https://github.com/Jvsrp77/robo-scanner-dou) — automated monitor for the Brazilian Federal Official Gazette: reads PDFs in memory, processes up to 400 pages concurrently and generates structured reports. *Python, PyMuPDF, Pandas*
 - [**controle_estoque_maui**](https://github.com/Jvsrp77/controle_estoque_maui) — cross-platform inventory management application. *C#, .NET MAUI*
 
-**Stack:** Python · Java · JavaScript · C# · C · SQL · VBA · MySQL · Git
+Some of the work described above is proprietary and is not published here.
+
+**Stack:** Python · Java · JavaScript · TypeScript · C# · C · SQL · VBA · MySQL · Git
 
 **Education:** B.Eng. Computer Engineering, Univap — expected 2028. Presented a quantitative research paper at the XXIX Latin American Meeting of Undergraduate Research (2025).
 
