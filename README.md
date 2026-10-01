@@ -8,7 +8,7 @@ Trabalho com automação de processos, pipelines de dados e visão computacional
 
 - **Pipelines em Python que rodam sozinhos.** Rotinas agendadas no servidor da empresa, com execução diária, que extraem dados do ERP e mantêm os relatórios atualizados sem ninguém apertar nada.
 - **Dashboards gerenciais.** Um arquivo HTML único, com filtros dinâmicos, mapa do Brasil clicável e cards de indicadores para a diretoria — gerado direto da extração do ERP.
-- **Sites institucionais.** Dois sites no ar, do layout à publicação.
+- **Sites institucionais.** Dois sites no ar, do layout à publicação — [América Talentos Humanos](https://americath.com.br) e [RHMaior Consulting](https://glowing-pithivier-f2a82e.netlify.app).
 - **Micro-SaaS** integrado ao marketplace do Mercado Livre, em TypeScript.
 - **Tour virtual 360°** de imóveis a partir de fotos de celular: costura de panorama, mapa de profundidade e visualizador com deslocamento.
 
@@ -16,6 +16,9 @@ Trabalho com automação de processos, pipelines de dados e visão computacional
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [**site-america-talentos-humanos**](https://github.com/Jvsrp77/site-america-talentos-humanos) | Site institucional e plataforma de recrutamento da América Talentos Humanos — vagas, candidatura online e painel administrativo. [Ver site](https://americath.com.br) | HTML, CSS, JavaScript, Supabase |
+| [**site-rhmaior-consulting**](https://github.com/Jvsrp77/site-rhmaior-consulting) | Site institucional e plataforma de recrutamento da RHMaior Consulting — vagas, candidatura online e painel administrativo. [Ver site](https://glowing-pithivier-f2a82e.netlify.app) | HTML, CSS, JavaScript, Supabase |
+| [**tour-virtual-360**](https://github.com/Jvsrp77/tour-virtual-360) | Tour virtual 360° de imóveis a partir de fotos de celular: costura de panorama, mapa de profundidade e visualizador com deslocamento. | Python |
 | [**formacerta-pwa**](https://github.com/Jvsrp77/formacerta-pwa) | Analisa a execução de exercícios em tempo real por visão computacional, detectando pontos corporais no navegador. Trabalho de Conclusão de Curso. | JavaScript, MediaPipe Pose, PWA |
 | [**robo-scanner-dou**](https://github.com/Jvsrp77/robo-scanner-dou) | Monitora publicações do Diário Oficial da União: lê PDFs em memória, processa até 400 páginas em paralelo e gera relatórios estruturados. | Python, PyMuPDF, Pandas, ThreadPoolExecutor |
 | [**controle_estoque_maui**](https://github.com/Jvsrp77/controle_estoque_maui) | Aplicação multiplataforma de controle de estoque. | C#, .NET MAUI |
@@ -52,12 +55,15 @@ I build process automation, data pipelines and computer vision tools — taking 
 
 - Scheduled Python pipelines running unattended on a company server, pulling data from the ERP and keeping reports current with no manual step.
 - Management dashboards delivered as a single self-contained HTML file, with dynamic filters, a clickable map of Brazil and executive KPI cards.
-- Two institutional websites, from layout to launch.
+- Two institutional websites, from layout to launch — [América Talentos Humanos](https://americath.com.br) and [RHMaior Consulting](https://glowing-pithivier-f2a82e.netlify.app).
 - A micro-SaaS product integrated with the Mercado Livre marketplace (TypeScript).
 - A 360° virtual property tour built from ordinary phone photos: panorama stitching, depth mapping and a viewer with parallax movement.
 
 **Public projects**
 
+- [**site-america-talentos-humanos**](https://github.com/Jvsrp77/site-america-talentos-humanos) — institutional website and recruitment platform: job listings, online applications and an admin panel. *HTML, CSS, JavaScript, Supabase*
+- [**site-rhmaior-consulting**](https://github.com/Jvsrp77/site-rhmaior-consulting) — institutional website and recruitment platform: job listings, online applications and an admin panel. *HTML, CSS, JavaScript, Supabase*
+- [**tour-virtual-360**](https://github.com/Jvsrp77/tour-virtual-360) — 360° virtual property tour from ordinary phone photos: panorama stitching, depth mapping and a parallax viewer. *Python*
 - [**formacerta-pwa**](https://github.com/Jvsrp77/formacerta-pwa) — progressive web app that analyzes exercise form in real time through computer vision, using MediaPipe Pose for in-browser body-landmark detection. Undergraduate capstone project. *JavaScript*
 - [**robo-scanner-dou**](https://github.com/Jvsrp77/robo-scanner-dou) — automated monitor for the Brazilian Federal Official Gazette: reads PDFs in memory, processes up to 400 pages concurrently and generates structured reports. *Python, PyMuPDF, Pandas*
 - [**controle_estoque_maui**](https://github.com/Jvsrp77/controle_estoque_maui) — cross-platform inventory management application. *C#, .NET MAUI*
