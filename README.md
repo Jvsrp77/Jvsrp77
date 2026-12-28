@@ -36,6 +36,7 @@ Parte do trabalho citado acima é de código proprietário e não está publicad
 ### Formação e pesquisa
 
 - **Engenharia da Computação** — Universidade do Vale do Paraíba (Univap), conclusão prevista para 2028
+- **XXX INIC** — Encontro Latino Americano de Iniciação Científica (2026). Primeiro autor do artigo *"FormaCerta AI: aplicativo web para análise biomecânica de exercícios em tempo real via visão computacional"* — [PDF](https://github.com/Jvsrp77/formacerta-pwa/blob/master/documentacao/artigo-inic-2026.pdf)
 - **XXIX INIC** — Encontro Latino Americano de Iniciação Científica (2025). Coautor e apresentador do artigo *"Evolução dos Processadores de Computadores Pessoais: Uma Análise Quantitativa de 1998 a 2019"*
 
 ### Trabalho de Graduação (2027)
@@ -84,7 +85,7 @@ Some of the work described above is proprietary and is not published here.
 
 **Stack:** Python · Java · JavaScript · TypeScript · C# · C · SQL · VBA · MySQL · Git
 
-**Education:** B.Eng. Computer Engineering, Univap — expected 2028. Presented a quantitative research paper at the XXIX Latin American Meeting of Undergraduate Research (2025).
+**Education:** B.Eng. Computer Engineering, Univap — expected 2028. Two papers at the Latin American Meeting of Undergraduate Research: lead author on a real-time biomechanical analysis system (XXX INIC, 2026) and co-author on a quantitative study of processor evolution (XXIX INIC, 2025).
 
 **Final-year project (2027):** *Vision-based autonomous car: perception-failure detection and graceful degradation.* Beyond detecting lanes, pedestrians and obstacles, the system estimates the confidence of its own perception from coherence signals and degrades its behaviour in steps when that confidence drops. Proposal approved without reservations in December 2026.
 
